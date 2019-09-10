@@ -14,5 +14,5 @@ Most of the work goes into correctly formatting your code and comments.
 Doxygen should take care of the rest.
 
 # Resources
-[Official Doxygen documentation](http://www.doxygen.nl/manual/index.html)
-[Carnegie Mellon Doxygen Guidelines](https://www.cs.cmu.edu/~410/doc/doxygen.html)
+- [Official Doxygen documentation](http://www.doxygen.nl/manual/index.html)
+- [Carnegie Mellon Doxygen Guidelines](https://www.cs.cmu.edu/~410/doc/doxygen.html)
